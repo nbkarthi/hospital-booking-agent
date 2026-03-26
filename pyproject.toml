@@ -1,0 +1,18 @@
+[project]
+name = "hospital-booking-agent"
+version = "0.1.0"
+description = "ClearVision Eye Clinic — standalone hospital booking agent powered by Nemo AI"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "starlette<1.0",
+    "uvicorn",
+    "sqlalchemy",
+    "python-dotenv",
+    "pydantic",
+    "strands-agents",
+    "openai",
+    "python-ulid",
+    "jinja2",
+    "alembic>=1.18.4",
+]

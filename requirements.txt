@@ -1,0 +1,10 @@
+fastapi
+starlette<1.0
+uvicorn
+sqlalchemy
+python-dotenv
+pydantic
+strands-agents
+openai
+python-ulid
+jinja2
